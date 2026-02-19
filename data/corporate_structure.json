@@ -1,0 +1,146 @@
+{
+  "company": "Mission Control",
+  "version": "2026.02.18",
+  "org_chart": {
+    "ceo": {
+      "name": "Rai",
+      "role": "CEO",
+      "type": "Human",
+      "reports_to": null,
+      "department": "Executive",
+      "level": 1
+    },
+    "c_suite": [
+      {
+        "name": "Jarvis",
+        "role": "Chief of Staff",
+        "type": "AI Agent",
+        "model": "MiniMax M2.5",
+        "reports_to": "Rai",
+        "department": "Executive",
+        "level": 2,
+        "responsibilities": ["Daily coordination", "Task management", "Briefings"],
+        "status": "Active"
+      }
+    ],
+    "departments": [
+      {
+        "id": "research",
+        "name": "Research & Analytics",
+        "lead": "Bob",
+        "level": 3,
+        "members": [
+          {
+            "name": "Bob",
+            "role": "Chief Research Analyst",
+            "type": "AI Agent",
+            "model": "MiniMax M2.5",
+            "reports_to": "Jarvis",
+            "department": "Research & Analytics",
+            "level": 4,
+            "responsibilities": ["Earnings research", "Grading system", "Analysis"],
+            "schedule": "Daily 6:30am PT",
+            "status": "Active"
+          }
+        ]
+      },
+      {
+        "id": "engineering",
+        "name": "Engineering & Development",
+        "lead": "Alex",
+        "level": 3,
+        "members": [
+          {
+            "name": "Alex",
+            "role": "Lead Developer",
+            "type": "AI Agent",
+            "model": "MiniMax M2.5",
+            "reports_to": "Jarvis",
+            "department": "Engineering & Development",
+            "level": 4,
+            "responsibilities": ["Coding", "Architecture", "Debugging"],
+            "status": "On-call"
+          },
+          {
+            "name": "Scout",
+            "role": "QA & Testing Lead",
+            "type": "AI Agent",
+            "model": "MiniMax M2.5",
+            "reports_to": "Alex",
+            "department": "Engineering & Development",
+            "level": 5,
+            "responsibilities": ["Testing", "Validation", "Bug detection"],
+            "status": "On-demand"
+          }
+        ]
+      },
+      {
+        "id": "operations",
+        "name": "Operations & Administration",
+        "lead": "Dave",
+        "level": 3,
+        "members": [
+          {
+            "name": "Dave",
+            "role": "Executive Assistant",
+            "type": "AI Agent",
+            "model": "MiniMax M2.5",
+            "reports_to": "Jarvis",
+            "department": "Operations & Administration",
+            "level": 4,
+            "responsibilities": ["Briefings", "Reports", "Scheduling"],
+            "schedule": "Daily 6am & 7pm PT",
+            "status": "Active"
+          }
+        ]
+      },
+      {
+        "id": "special",
+        "name": "Special Projects",
+        "lead": "Kimi",
+        "level": 3,
+        "members": [
+          {
+            "name": "Kimi",
+            "role": "Special Projects Lead",
+            "type": "AI Agent",
+            "model": "Moonshot K2.5",
+            "reports_to": "Jarvis",
+            "department": "Special Projects",
+            "level": 4,
+            "responsibilities": ["Complex setups", "Research", "Problem solving"],
+            "status": "On-demand"
+          }
+        ]
+      }
+    ]
+  },
+  "infrastructure": [
+    {
+      "name": "Mission Control Dashboard",
+      "type": "Docker Container",
+      "purpose": "Portfolio tracking, ideas pipeline, API monitoring",
+      "url": "http://localhost:8080",
+      "status": "Active"
+    },
+    {
+      "name": "RaiClaw1_bot",
+      "type": "Telegram Bot",
+      "purpose": "Mobile alerts, quick communication",
+      "status": "Active"
+    },
+    {
+      "name": "Cron Scheduler",
+      "type": "Automation",
+      "purpose": "Automated daily/weekly tasks",
+      "jobs_count": 35,
+      "status": "Active"
+    }
+  ],
+  "model_usage": {
+    "primary": "MiniMax M2.5",
+    "subscription": "Unlimited monthly",
+    "special_projects": "Moonshot K2.5 (on-demand)",
+    "deprecated": "DeepSeek V3 (pay-per-use, phased out)"
+  }
+}

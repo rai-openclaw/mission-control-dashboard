@@ -1,0 +1,128 @@
+[
+  {
+    "id": "minimax",
+    "name": "MiniMax M2.5",
+    "provider": "MiniMax",
+    "purpose": "Primary LLM for general tasks and reasoning",
+    "login": "OAuth via minimax-portal",
+    "tier": "Paid",
+    "status": "Active",
+    "pricing": {
+      "input_per_1m": "TBD",
+      "output_per_1m": "TBD"
+    },
+    "dashboard_url": "https://platform.minimax.io/",
+    "limits": {
+      "requests_per_min": 60,
+      "monthly_limit": "Unlimited"
+    }
+  },
+  {
+    "id": "moonshot-kimi",
+    "name": "Moonshot Kimi K2.5",
+    "provider": "Moonshot",
+    "purpose": "Complex tasks, coding setup, config management",
+    "login": "raito09726@gmail.com",
+    "tier": "Paid",
+    "status": "Active",
+    "pricing": {
+      "input_per_1m": 0.50,
+      "output_per_1m": 2.00
+    },
+    "dashboard_url": "https://platform.moonshot.cn/",
+    "limits": {
+      "requests_per_min": 60,
+      "monthly_limit": null
+    }
+  },
+  {
+    "id": "deepseek-v3",
+    "name": "DeepSeek V3",
+    "provider": "DeepSeek",
+    "purpose": "Coding assistance for Alex and development work",
+    "login": "raito09726@gmail.com",
+    "tier": "Paid",
+    "status": "Active",
+    "pricing": {
+      "input_per_1m": 0.14,
+      "output_per_1m": 0.28
+    },
+    "dashboard_url": "https://platform.deepseek.com/api-keys",
+    "limits": {
+      "requests_per_min": 30,
+      "monthly_limit": null
+    }
+  },
+  {
+    "id": "finnhub",
+    "name": "Finnhub",
+    "provider": "Finnhub",
+    "purpose": "Real-time stock prices and financial data",
+    "login": "raito09726@gmail.com",
+    "tier": "Free",
+    "status": "Active",
+    "pricing": {
+      "input_per_1m": "Free",
+      "output_per_1m": "Free"
+    },
+    "dashboard_url": "https://finnhub.io/dashboard",
+    "limits": {
+      "requests_per_min": 60,
+      "monthly_limit": "Unlimited"
+    }
+  },
+  {
+    "id": "brave-search",
+    "name": "Brave Search",
+    "provider": "Brave",
+    "purpose": "Web search and information retrieval",
+    "login": "guanwu097@gmail.com",
+    "tier": "Free",
+    "status": "Active",
+    "pricing": {
+      "input_per_1m": "Free",
+      "output_per_1m": "Free"
+    },
+    "dashboard_url": "https://brave.com/search/api/",
+    "limits": {
+      "requests_per_min": null,
+      "monthly_limit": "Unlimited"
+    }
+  },
+  {
+    "id": "gmail",
+    "name": "Gmail (SMTP/IMAP)",
+    "provider": "Google",
+    "purpose": "Trade confirmations and email reports",
+    "login": "raito09726@gmail.com / App Password",
+    "tier": "Free",
+    "status": "Active",
+    "pricing": {
+      "input_per_1m": "Free",
+      "output_per_1m": "Free"
+    },
+    "dashboard_url": "https://myaccount.google.com/",
+    "limits": {
+      "requests_per_min": null,
+      "monthly_limit": "Unlimited"
+    }
+  },
+  {
+    "id": "telegram",
+    "name": "Telegram Bot",
+    "provider": "Telegram",
+    "purpose": "Messaging and alerts",
+    "login": "Bot: RaiClaw1_bot",
+    "tier": "Free",
+    "status": "Active",
+    "pricing": {
+      "input_per_1m": "Free",
+      "output_per_1m": "Free"
+    },
+    "dashboard_url": "https://t.me/RaiClaw1_bot",
+    "limits": {
+      "requests_per_min": null,
+      "monthly_limit": "Unlimited"
+    }
+  }
+]

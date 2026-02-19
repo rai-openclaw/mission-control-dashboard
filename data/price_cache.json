@@ -1,0 +1,185 @@
+{
+  "version": "2.0",
+  "last_updated": "2026-02-18T14:33:48.129238",
+  "prices": {
+    "stocks": {
+      "AMD": {
+        "price": 198.27,
+        "source": "finnhub",
+        "timestamp": "2026-02-18T14:33:48.548876"
+      },
+      "CELH": {
+        "price": 43.57,
+        "source": "finnhub",
+        "timestamp": "2026-02-18T14:33:48.883499"
+      },
+      "QQQ": {
+        "price": 601.45,
+        "source": "finnhub",
+        "timestamp": "2026-02-18T14:33:49.137487"
+      },
+      "CAKE": {
+        "price": 63.12,
+        "source": "finnhub",
+        "timestamp": "2026-02-18T14:33:49.463560"
+      },
+      "NKE": {
+        "price": 64.77,
+        "source": "finnhub",
+        "timestamp": "2026-02-18T14:33:49.760096"
+      },
+      "VAW": {
+        "price": 240.16,
+        "source": "finnhub",
+        "timestamp": "2026-02-18T14:33:50.102786"
+      },
+      "GOOG": {
+        "price": 304.39,
+        "source": "finnhub",
+        "timestamp": "2026-02-18T14:33:50.399097"
+      },
+      "NOW": {
+        "price": 103.83,
+        "source": "finnhub",
+        "timestamp": "2026-02-18T14:33:50.657107"
+      },
+      "MSFT": {
+        "price": 396.78,
+        "source": "finnhub",
+        "timestamp": "2026-02-18T14:33:50.940700"
+      },
+      "SHOP": {
+        "price": 113.68,
+        "source": "finnhub",
+        "timestamp": "2026-02-18T14:33:51.216552"
+      },
+      "AXON": {
+        "price": 431.22,
+        "source": "finnhub",
+        "timestamp": "2026-02-18T14:33:51.493034"
+      },
+      "ELF": {
+        "price": 87.01,
+        "source": "finnhub",
+        "timestamp": "2026-02-18T14:33:51.746205"
+      },
+      "VTMSX": {
+        "price": 107.04,
+        "source": "yahoo",
+        "timestamp": "2026-02-18T14:33:52.527932"
+      },
+      "NIO": {
+        "price": 4.98,
+        "source": "finnhub",
+        "timestamp": "2026-02-18T14:33:52.892124"
+      },
+      "VTCLX": {
+        "price": 352.48,
+        "source": "yahoo",
+        "timestamp": "2026-02-18T14:33:53.651391"
+      },
+      "FUBO": {
+        "price": 1.33,
+        "source": "finnhub",
+        "timestamp": "2026-02-18T14:33:53.940561"
+      },
+      "NFLX": {
+        "price": 76.67,
+        "source": "finnhub",
+        "timestamp": "2026-02-18T14:33:54.245323"
+      },
+      "SGOV": {
+        "price": 100.55,
+        "source": "finnhub",
+        "timestamp": "2026-02-18T14:33:54.531169"
+      },
+      "TSLZ": {
+        "price": 13.54,
+        "source": "finnhub",
+        "timestamp": "2026-02-18T14:33:54.806443"
+      },
+      "LDI": {
+        "price": 2.04,
+        "source": "finnhub",
+        "timestamp": "2026-02-18T14:33:55.056654"
+      },
+      "TTD": {
+        "price": 24.99,
+        "source": "finnhub",
+        "timestamp": "2026-02-18T14:33:55.324172"
+      },
+      "ADBE": {
+        "price": 257.15,
+        "source": "finnhub",
+        "timestamp": "2026-02-18T14:33:55.672623"
+      },
+      "VSEQX": {
+        "price": 39.35,
+        "source": "yahoo",
+        "timestamp": "2026-02-18T14:33:56.341887"
+      },
+      "HOOD": {
+        "price": 74.52,
+        "source": "finnhub",
+        "timestamp": "2026-02-18T14:33:56.620853"
+      },
+      "AMZN": {
+        "price": 203.2,
+        "source": "finnhub",
+        "timestamp": "2026-02-18T14:33:56.912591"
+      },
+      "FIGR": {
+        "price": 34.73,
+        "source": "finnhub",
+        "timestamp": "2026-02-18T14:33:57.191349"
+      },
+      "SOFI": {
+        "price": 19.38,
+        "source": "finnhub",
+        "timestamp": "2026-02-18T14:33:57.474741"
+      },
+      "RKT": {
+        "price": 18.2,
+        "source": "finnhub",
+        "timestamp": "2026-02-18T14:33:57.779335"
+      },
+      "PYPL": {
+        "price": 40.86,
+        "source": "finnhub",
+        "timestamp": "2026-02-18T14:33:58.149483"
+      },
+      "LYFT": {
+        "price": 13.4,
+        "source": "finnhub",
+        "timestamp": "2026-02-18T14:33:58.451902"
+      },
+      "SG": {
+        "price": 5.35,
+        "source": "finnhub",
+        "timestamp": "2026-02-18T14:33:58.724110"
+      },
+      "VST": {
+        "price": 173.94,
+        "source": "finnhub",
+        "timestamp": "2026-02-18T14:33:58.996907"
+      },
+      "CRM": {
+        "price": 182.18,
+        "source": "finnhub",
+        "timestamp": "2026-02-18T14:33:59.275941"
+      },
+      "UPWK": {
+        "price": 13.72,
+        "source": "finnhub",
+        "timestamp": "2026-02-18T14:33:59.608317"
+      }
+    },
+    "crypto": {
+      "ETH": {
+        "price": 1968.47,
+        "source": "coingecko",
+        "timestamp": "2026-02-18T14:33:59.836374"
+      }
+    }
+  }
+}
